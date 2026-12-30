@@ -1,7 +1,7 @@
 {
   "name": "i-want-it-all",
-  "version": "1.7.0",
-  "description": "Umbrella — installs all superbereza skills at once (things, drop, agent-sessions, claude-session-keeper, claude-session-teleport, browser, agent-notification-manager). I want it all, and I want it now.",
+  "version": "1.8.0",
+  "description": "Umbrella — installs all superbereza skills at once (things, drop, agent-sessions, browser, agent-notification-manager). I want it all, and I want it now.",
   "author": {
     "name": "superbereza"
   },
@@ -17,8 +17,6 @@
     "drop",
     "agent-sessions",
     "agent-notification-manager",
-    "claude-session-keeper",
-    "browser",
-    "claude-session-teleport"
+    "browser"
   ]
 }

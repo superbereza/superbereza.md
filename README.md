@@ -33,8 +33,6 @@ claude plugin install things@superbereza.md
 | `drop` | Share any file, folder, or app via a password-protected HTTPS link | [agent-instant-drop](https://github.com/superbereza/agent-instant-drop) |
 | `agent-sessions` | Spawn, message and close Claude Code / Codex / any-CLI sessions in herdr or tmux (+ tmux→herdr migration) | [agent-sessions](https://github.com/superbereza/agent-sessions) |
 | `agent-notification-manager` | Wakes an agent session when something is due: promises with reminders, quiet windows, source scripts (needs `notify service install` once) | [agent-notification-manager](https://github.com/superbereza/agent-notification-manager) |
-| `claude-session-keeper` | Persist Remote Control / tmux sessions across reboots and crashes | [claude-session-keeper](https://github.com/superbereza/claude-session-keeper) |
-| `claude-session-teleport` | Move a live chat session between machines — clone/migrate + tmux respawn | [claude-session-teleport](https://github.com/superbereza/claude-session-teleport) |
 | `browser` | Drive a real, headed web browser from the agent (persistent Playwright daemon) | [browser-skill](https://github.com/superbereza/browser-skill) |
 | `i-want-it-all` | Umbrella — installs all of the above at once | — (lives here) |
 
