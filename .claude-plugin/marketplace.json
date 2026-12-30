@@ -1,6 +1,6 @@
 {
   "name": "superbereza.md",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Public skills for AI coding agents — Things 3, file/app sharing, remote-control, browser automation.",
   "owner": {
     "name": "superbereza"
@@ -31,6 +31,14 @@
       }
     },
     {
+      "name": "agent-notification-manager",
+      "description": "Wakes a coding-agent session when something is due — promises with reminders, quiet windows, your own source scripts; a small local service without an LLM",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/superbereza/agent-notification-manager.git"
+      }
+    },
+    {
       "name": "claude-session-keeper",
       "description": "Persist long-running Claude Code Remote Control / tmux sessions across reboots and crashes — self-register + self-heal",
       "source": {
@@ -56,7 +64,7 @@
     },
     {
       "name": "i-want-it-all",
-      "description": "Umbrella — install all superbereza skills at once (things, drop, agent-sessions, keeper, teleport, browser)",
+      "description": "Umbrella — install all superbereza skills at once (things, drop, agent-sessions, keeper, teleport, browser, notification-manager)",
       "source": "./all"
     }
   ]
